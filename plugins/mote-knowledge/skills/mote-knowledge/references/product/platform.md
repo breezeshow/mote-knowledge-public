@@ -22,8 +22,10 @@ controlling which features are available, and reporting on usage. It covers:
 - **Class management.** Teachers create classes from the **My Classes** dashboard,
   enroll students through **Google Classroom** (the main way in; the roster keeps
   syncing), a join link, a 6-letter class code, or a QR code. A class takes up to
-  **40 students**. Class limits per teacher: Free or trial **1**, Unlimited **5**,
-  School and District plans **no limit**, and use
+  **40 students**. Class limits per teacher: School and District plans **no
+  limit**; a Class plan **one class**; everyone else only during their one 90-day
+  class trial (Free or trial **1**, Unlimited **5**), after which their classes
+  are view only (see [trials.md](../commercial/trials.md)). Teachers use
   the **Class Dashboard** to see student-level usage (Read Aloud minutes, Motes
   created, translations made). **Teacher Feature Controls** enable or disable Chrome Extension
   features for a whole class or an individual student, and **Assessment Mode**

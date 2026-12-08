@@ -76,7 +76,7 @@ backs up. Where the honest answer is "not yet", we say so.
 | "We already have Read&Write" | Here's how Mote fits the workflow you already have, how easy it is to roll out, and how its features match the ones your teachers use. Send us your Read&Write quote and we'll show you a side-by-side. Don't claim we're cheaper |
 | "How do we show it's being used?" | Teachers see usage per student (Read Aloud minutes, translations). Admins see usage across the school, and the Impact Report summarizes it for the district |
 | "Is student data safe?" | FERPA and COPPA compliant, Student Privacy Pledge signatory, data stored in the US |
-| "My district won't pay for it" | Give us the email of the person who decides, and we'll make the case to them. Meanwhile, Unlimited is $99 a year for one teacher and gives up to 5 classes a 90-day trial |
+| "My district won't pay for it" | Give us the email of the person who decides, and we'll make the case to them. Meanwhile, Unlimited is $99 a year for one teacher, with up to 5 classes during a 90-day class trial |
 | "Does it work on iPads?" | Mote for iOS brings Read Aloud, Translation and more to iPad. Don't promise the same tools as on Chromebooks; see the comparison in [mote-ios.md](../product/mote-ios.md) |
 | "Does it work during tests?" | Read Aloud works in Google Forms quizzes, including in Locked Mode, and Assessment Mode controls which tools are on during a test. For locked-down exams, Mote for Assessments runs as a kiosk app on a dedicated Chromebook |
 

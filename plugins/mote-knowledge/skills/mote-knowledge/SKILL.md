@@ -58,7 +58,7 @@ explicitly asked (active and supported, but not lead-with):
 user (also sold per seat for groups of 2 to 49); **Class $499 a year** for one class of 40 seats, up to 3 for teachers (USD
 only; $549 by purchase order); School building $1,500; **District from $2,500 a
 year** ("Contact us for a quote"). Department is retired. Ways to try: the educator trial (14 days for new
-signups), the class trial (90 days per student, up to 40 per class), and the school
+signups), the class trial (90 days per teacher, once, up to 40 students per class), and the school
 or district pilot. Detail in `references/commercial/`.
 
 **Founded** January 2020 by Will Jackson (CEO) and Alex Nunes (CTO). Mote

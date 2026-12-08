@@ -40,7 +40,9 @@ Translation in 60+ languages, Speech to Text, Text Prediction, Highlighter,
 Screen Mask, Dictionary, Mote Writing Review), Mote PDF, Mote Vocab, Google
 Forms (turning on Read Aloud for a Form students use) and the other Google
 integrations, voice notes up to 5 minutes with Motebook, and **up to 5
-classes**, each giving up to 40 students a 90-day trial.
+classes during the teacher's 90-day class trial** (one trial per teacher, ever),
+each with up to 40 students. After the class trial, classes are view only unless
+a Class plan or a school or district plan pays for them.
 
 **Leaves out:** admin features (seat management, adding users, domain
 enablement, analytics, ClassLink sign-in).
