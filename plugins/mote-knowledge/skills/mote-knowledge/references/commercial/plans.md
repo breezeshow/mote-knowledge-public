@@ -52,8 +52,8 @@ Customers often call Unlimited "premium". Use that word once in an FAQ
 
 ## Class
 
-For **one class**: 40 seats, up to 3 of them for teachers. $499 a year (USD
-only), or $549 by purchase order. Starts with a 90-day class trial ("Start class
+For **one class**: 40 seats, up to 3 of them for teachers. $499 a year (£399, €399, CA$625 or
+A$625 in other currencies), or $549 by purchase order. Starts with a 90-day class trial ("Start class
 trial").
 
 **Includes:** everything in Unlimited for everyone in the class, plus the class

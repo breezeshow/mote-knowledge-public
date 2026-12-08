@@ -1,6 +1,6 @@
 ---
 title: Pricing facts
-summary: 'Canonical Mote prices in all five currencies: Free, Unlimited ($99/yr), Class ($499/yr, USD only), School building ($1,500), District (custom quote, from $2,500). Chargebee is always right.'
+summary: 'Canonical Mote prices in all five currencies: Free, Unlimited ($99/yr), Class ($499/yr, £399, €399, CA$625, A$625), School building ($1,500), District (custom quote, from $2,500). Chargebee is always right.'
 type: facts
 domain: commercial
 last-reviewed: 2026-11-23
@@ -9,6 +9,7 @@ sources:
   - https://app.mote.com/pricing/usd
   - Chargebee item prices unlimited-*-20220803, school-building-*-2025, mote-small-school-district-*-Yearly, school-*-20260814 (read 2026-11-03); class-school-usd-2026 (item mote-class, created 2026-11-12)
   - Class SKU launch audit, story 27100 (2026-11-20)
+  - Class prices in GBP, EUR, CAD and AUD read from app.mote.com/pricing/<currency> (2026-12-08)
 ---
 
 # Pricing facts
@@ -26,15 +27,15 @@ sources:
 | Free | $0 | £0 | €0 | CA$0 | A$0 | Sign up; limited tools |
 | Unlimited, yearly | $99 | £80 | €80 | CA$125 | A$125 | Online, one user: a teacher or a student |
 | Unlimited, monthly | $11.99 | £9.49 | €9.49 | CA$14.99 | A$14.99 | Online, one user (per month) |
-| Class | $499 | n/a | n/a | n/a | n/a | One class: 40 seats, up to 3 of them for teachers. $549 by purchase order. USD only |
+| Class | $499 | £399 | €399 | CA$625 | A$625 | One class: 40 seats, up to 3 of them for teachers. $549 by purchase order |
 | School building | $1,500 | £1,400 | €1,500 | CA$2,100 | A$2,000 | By quote. Up to 1,000 staff and students in one building |
 | District | From $2,500 | From £2,000 | From €2,000 | From CA$3,000 | From A$3,000 | Custom quote, priced per seat, through sales |
 
-These are the only five currencies Mote sells in. Class is sold in USD only.
+These are the only five currencies Mote sells in.
 
 ## Class
 
-$499 a year (USD), launched November 2026. One class of **40 seats, up to 3 of
+$499 a year (£399, €399, CA$625 or A$625 in the other currencies), launched November 2026. One class of **40 seats, up to 3 of
 them for teachers**; the card subtitle is "40 seats, up to 3 for teachers". Every
 Unlimited tool for everyone in the class, plus the class tools: students in a
 class, joining a class, student analytics, Teacher Feature Controls and

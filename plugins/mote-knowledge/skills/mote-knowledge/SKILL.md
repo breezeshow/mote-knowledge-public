@@ -55,8 +55,8 @@ explicitly asked (active and supported, but not lead-with):
 
 **Plans and prices** (checked against Chargebee, 2026-11-03, Class added
 2026-11-23; Chargebee is always right): Free; **Unlimited $99 a year** for one
-user (also sold per seat for groups of 2 to 49); **Class $499 a year** for one class of 40 seats, up to 3 for teachers (USD
-only; $549 by purchase order); School building $1,500; **District from $2,500 a
+user (also sold per seat for groups of 2 to 49); **Class $499 a year** for one class of 40 seats, up to 3 for teachers (£399, €399,
+CA$625 or A$625 in other currencies; $549 by purchase order); School building $1,500; **District from $2,500 a
 year** ("Contact us for a quote"). Department is retired. Ways to try: the educator trial (14 days for new
 signups), the class trial (90 days per teacher, once, up to 40 students per class), and the school
 or district pilot. Detail in `references/commercial/`.
