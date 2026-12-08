@@ -129,5 +129,8 @@ Mote's strong, honest line is that the whole accessibility toolkit is in
 every student's hands by default; what changes for Tier 2 or Tier 3 students
 is the formality and depth of use, not their access.
 
+Do not argue against schools taking tools away when a student changes tier. We
+looked for evidence of that practice in December 2026 and did not find it.
+
 The live pillar at [mote.com/pillar-pages/mtss](https://www.mote.com/pillar-pages/mtss)
 is the authoritative source for the long-form positioning.

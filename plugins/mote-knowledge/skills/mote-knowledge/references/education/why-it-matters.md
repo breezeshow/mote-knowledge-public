@@ -69,6 +69,12 @@ are not reading proficiently, and scores fell nationally between 2022 and 2024.
   significantly.** *(Park, Takahashi, Roberts & Delise, "Effects of text-to-speech
   software use on the reading proficiency of high school struggling readers,"
   Assistive Technology, 2017.)*
+- A meta-analysis of 22 studies found that **text-to-speech and read-aloud tools
+  improve reading comprehension for students with reading disabilities** (d = .35).
+  *(Wood, Moxley, Tighe & Wagner, Journal of Learning Disabilities, 2018.)*
+- A review of 46 studies found **no overall difference in comprehension between
+  listening to a text and reading it.** *(Clinton-Lisell, Review of Educational
+  Research, 2022.)*
 
 ## How to use this file
 

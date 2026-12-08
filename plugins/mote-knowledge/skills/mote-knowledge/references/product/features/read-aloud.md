@@ -12,7 +12,8 @@ review-interval: 180d
 **Description.** Read Aloud turns any written content into natural, human-like
 speech, including maths equations and words embedded in graphics or images. It
 works on any webpage, and in Google Docs, Slides, PDFs, and Google Forms quizzes.
-Each word is highlighted as it is read, so students can follow along. A diverse
+Each word is highlighted as it is read, so students can follow along. Eye-tracking
+research shows that highlighting keeps a reader's eyes on the word being spoken. A diverse
 range of voices is available, along with adjustable speed and highlight color.
 
 **How to use it.** Open the Mote Chrome Extension and go to **Reading Mode**.
