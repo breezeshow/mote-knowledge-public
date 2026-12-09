@@ -145,7 +145,9 @@ dedicated files.
   Mode; locked-down exams go to Mote for Assessments.
 - Never describe **Mote Loops** or **Totes** as available (retired 2026-07-21),
   and never quote **$59.40** as the Unlimited price.
-- Never claim a **SOC 2 report** for Mote itself, or **WCAG 2.1 AA** conformance.
+- Never claim a **SOC 2 report** for Mote itself. Claim WCAG conformance only
+  for the products and standards in the published VPATs (see
+  `references/trust/compliance.md`), and never say "fully WCAG compliant".
 - Never use **"struggling readers"**, "diverse learners", or equity / DEI
   language in our own copy.
 - Never discuss **discontinued Mote products**.

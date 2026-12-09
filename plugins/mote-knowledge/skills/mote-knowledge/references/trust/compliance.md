@@ -3,10 +3,11 @@ title: Compliance
 summary: 'Mote''s regulatory compliance and certification posture: education-privacy law, infrastructure certifications, DPA, and jurisdiction notes.'
 type: facts
 domain: trust
-last-reviewed: 2026-11-04
+last-reviewed: 2026-12-09
 review-interval: 180d
 sources:
   - https://www.mote.com/privacy
+  - https://www.mote.com/accessibility (accessibility statement updated 2026-05-15; checked 2026-12-09)
 ---
 
 # Compliance
@@ -79,11 +80,36 @@ mote.com/privacy. Contact `support@mote.com`.
 - [security.md](./security.md): infrastructure and breach response.
 - [sub-processors.md](./sub-processors.md): third parties Mote uses.
 
+## Accessibility reports (VPATs)
+
+Mote publishes independent accessibility conformance reports at
+[mote.com/accessibility](https://www.mote.com/accessibility) (statement updated
+15 May 2026). That page is the source; link to it rather than attaching copies.
+All four are VPAT 2.5 INTL reports:
+
+| Product (name on the accessibility page) | Standards | Report date |
+|---|---|---|
+| Mote Chrome Extension, the sidebar ("moteSidebar") | WCAG 2.2, Section 508 and EN 301 549 | May 2026 |
+| Mote Vocab, app.mote.com/mastery ("moteMastery") | WCAG 2.1 AA and EN 301 549 | May 2026 |
+| Embedded voice recorder, now part of the Mote Chrome Extension ("moteClassic") | WCAG 2.1 AA and EN 301 549 | July 2024 |
+| mote.com web portal | WCAG 2.1 AA and EN 301 549 | July 2024 |
+
+- **Claim conformance only for the products and standards listed**, and say
+  "independent accessibility reports (VPATs)", never "fully WCAG compliant".
+- The Chrome Extension report names WCAG 2.2 without a level; don't add "AA"
+  to it.
+- Use current product names in copy (Mote Vocab, Mote Chrome Extension); the
+  page still shows the old names, so give them in brackets if a buyer needs to
+  match the files.
+- **Mote PDF has no published report yet.** A Mote PDF VPAT has been mentioned
+  internally, but don't claim it until it appears on mote.com/accessibility.
+
 ## Claims not to make
 
 - Don't claim a **SOC 2 report for Mote itself**; only AWS holds one (see above).
-- Don't claim **WCAG 2.1 AA conformance** until Mote's accessibility report is
-  published.
+- Don't claim WCAG conformance beyond the reports listed in
+  [Accessibility reports (VPATs)](#accessibility-reports-vpats), and never say
+  "fully WCAG compliant".
 - **FERPA and COPPA always lead** on every surface. GDPR, the EU-U.S. Data
   Privacy Framework (UK Extension) and the Australian Privacy Act are for European
   and Australian audiences and RFPs.
