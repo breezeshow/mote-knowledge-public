@@ -198,6 +198,7 @@ all of them.
 | `integrations.md` | Where Mote works (Chrome, Google, Canvas). |
 | `onboarding-and-learning.md` | Getting-started questions. |
 | `features/*.md` | Any specific feature (Read Aloud, Translation, Screen Mask, etc.). |
+| `image-library.md` | Need a real image of Mote (screenshot, sidebar panel, toolbar, iOS screen, admin dashboard, feature icon). 137 approved images with CDN links and descriptions. Use these instead of generating or mocking up Mote's UI. |
 
 ### `references/market/`
 

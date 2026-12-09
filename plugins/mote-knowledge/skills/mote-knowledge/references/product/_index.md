@@ -17,3 +17,4 @@ review-interval: 180d
 - [integrations.md](./integrations.md): where Mote works (Chrome, Google, Canvas…).
 - [onboarding-and-learning.md](./onboarding-and-learning.md): getting started + learning resources.
 - [features/](./features/_index.md): one file per feature.
+- [image-library.md](./image-library.md): approved real product images (screenshots, panels, iOS screens, icons) with CDN links.

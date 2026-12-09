@@ -32,7 +32,8 @@ These apply to every image type, every channel.
   at it. *"The image IS the verb."* Depict the action, not the idea around
   it.
 - **Honest framing.** No fake or generated screenshots of Mote's UI. Use real
-  product captures.
+  product captures from the approved
+  [product image library](../../product/image-library.md).
 
 ## Style files
 
