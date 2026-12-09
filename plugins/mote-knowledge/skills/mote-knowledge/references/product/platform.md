@@ -3,7 +3,7 @@ title: Mote Admin Tools
 summary: 'Mote''s admin layer for schools and districts: accounts, classes, logins, feature controls, and usage reporting.'
 type: facts
 domain: product
-last-reviewed: 2026-11-26
+last-reviewed: 2026-12-09
 review-interval: 180d
 ---
 
@@ -67,10 +67,22 @@ controlling which features are available, and reporting on usage. It covers:
   whole institution. Domain options include "Student unlimited" and "All users
   Unlimited". An account has one owner and any number of admins; minors can't be
   admins.
-- **Login options and rostering.** Users sign in with **Google SSO**, **ClassLink
+- **Special education coordinators.** An owner or admin can give a school user
+  **special education coordinator** rights in Manage Users (never a student). A
+  coordinator sets a student's **accommodations** under an **IEP**, a **504 plan**
+  or an **EL plan**: which Mote features the student keeps whatever a teacher
+  does. Each accommodation is **Always on** or **Can pause for assessments**.
+  Teachers see a student's accommodations on the class roster and can't turn them
+  off; Assessment Mode pauses only the ones marked as pausable. A feature the
+  school has set to Off for all can't be made an accommodation. External line:
+  *"Coordinators can set a student's accommodations so another teacher can't
+  switch them off."*
+- **Login options.** Users sign in with **Google SSO**, **ClassLink
   SSO**, **Sign in with Apple**, or **email** verification (Google SSO is recommended for the best Google
-  Workspace experience). Mote honors **ClassLink rostering**, and classes can be
-  imported from Google Classroom to map students to their teachers. Mote does
+  Workspace experience). **ClassLink is sign-in only:** Mote does **not** roster
+  through ClassLink, and there is no automatic district roster sync. Teachers
+  bring their students in by importing their own class from Google Classroom (My
+  Classes), which maps students to that teacher. Mote does
   **not** support Clever, Microsoft / Entra, SAML or OneRoster; never claim them.
 - **Deployment.** IT force-installs the Chrome Extension for everyone from the
   Google Admin console (extension ID `ajphlblkfpppdpkgokiejbjfohfohhmk`). There is

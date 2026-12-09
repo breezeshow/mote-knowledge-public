@@ -91,8 +91,8 @@ advertise a per-student or per-seat district rate.
 ### What school and district plans add
 
 - **Rollout:** IT installs from the Google Admin console. Admins add people by
-  domain, CSV upload or email. Google, ClassLink or email sign-in; ClassLink
-  rostering.
+  domain, CSV upload or email. Google, ClassLink or email sign-in (ClassLink is
+  sign-in only, not rostering).
 - **Controls:** Feature Access (each tool On, Off for all, or Off by default),
   privacy controls, Assessment Mode.
 - **Analytics:** the My School dashboard, usage data and the Impact Report.

@@ -35,9 +35,10 @@ than as a separate destination:
   supports other popular curriculum publisher and e-reader platforms too, and the
   team works with district partners to extend support to additional platforms where
   it is needed.
-- **Single sign-on and rostering:** users sign in with Google SSO, ClassLink SSO or
-  Sign in with Apple, as well as by email; Mote honors **ClassLink rostering** and can import classes
-  from Google Classroom to map students to their teachers (see
+- **Single sign-on:** users sign in with Google SSO, ClassLink SSO or
+  Sign in with Apple, as well as by email. **ClassLink is sign-in only**; Mote does
+  not roster through ClassLink. Teachers can import their own classes from Google
+  Classroom to map students to them (see
   [Mote Admin Tools](./platform.md)).
 
 **Not supported, so don't claim them:** Microsoft Edge (Mote doesn't work in Edge

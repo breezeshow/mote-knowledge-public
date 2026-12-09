@@ -57,7 +57,7 @@ Three ways:
 ## Single sign-on
 
 - **Google SSO** (recommended for Google Workspace schools)
-- **ClassLink SSO** (and ClassLink rostering)
+- **ClassLink SSO** (sign-in only; Mote does not roster through ClassLink)
 - **Sign in with Apple**
 - **Email** verification
 
