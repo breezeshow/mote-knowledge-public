@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "mote-knowledge",
-      "version": "0.7.9",
+      "version": "0.7.10",
       "source": "./plugins/mote-knowledge",
       "category": "marketing"
     }

@@ -17,8 +17,8 @@ sources:
 |---|---|
 | Legal entity | Mote Technologies, Inc. |
 | Incorporated | Delaware, USA |
-| Headquarters | San Francisco, California, USA |
-| Registered address | 548 Market St, PMB 52828, San Francisco, CA 94104-5401, USA |
+| Headquarters | Austin, Texas, USA |
+| Registered address | 14205 N Mo Pac Expy Ste 570 PMB 52828, Austin, TX 78728-6529, USA (was 548 Market St, San Francisco, until Dec 2026) |
 | Founded | 2020; launched January 2020 with first Chrome extension beta in March 2020 |
 | Founders | Alex Nunes (CTO) and Will Jackson (CEO) |
 | Schools | 25,000+ |
